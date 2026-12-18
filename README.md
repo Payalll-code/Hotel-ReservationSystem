@@ -48,4 +48,4 @@ A console-based Hotel Reservation Managment System developed using Java
 
 This project helped me practice Java OOP concepts, ArrayList, file handling, validation, and building a menu-driven application.
 
-**Developed as part of the CodeAlpha Java Programming Internship.**
+
