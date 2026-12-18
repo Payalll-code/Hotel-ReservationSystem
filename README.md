@@ -1,6 +1,6 @@
-# Hotel Reservation System
+# Hotel Reservation Managment System
 
-A console-based Hotel Reservation System developed using Java as part of my CodeAlpha Internship.
+A console-based Hotel Reservation Managment System developed using Java 
 
 ## Features
 
